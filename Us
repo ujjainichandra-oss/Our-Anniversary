@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baba…</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #1c1c1c, #111);
+    color: #f0e5cf;
+    overflow-x: hidden;
+  }
+  .container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 0;
+  }
+  h1 {
+    text-align: center;
+    color: #ff6b81;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: 1.1em;
+    line-height: 1.8em;
+    margin-bottom: 20px;
+  }
+  .highlight {
+    color: #ff6b81;
+    font-weight: bold;
+  }
+  .italic {
+    font-style: italic;
+    color: #ffb347;
+  }
+  .easter {
+    color: #7fffd4;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3em;
+    color: #ff6b81;
+  }
+  .heart {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background: red;
+    transform: rotate(-45deg);
+    top: 50%;
+    left: 50%;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.7;
+    z-index: 0;
+  }
+  .heart::before, .heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    border-radius: 50%;
+  }
+  .heart::before { top: -10px; left: 0; }
+  .heart::after { left: 10px; top: 0; }
+  @keyframes float {
+    0% { transform: translate(-50%, -50%) rotate(-45deg) translateY(0); }
+    50% { transform: translate(-50%, -50%) rotate(-45deg) translateY(-20px); }
+    100% { transform: translate(-50%, -50%) rotate(-45deg) translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<div class="heart"></div>
+<div class="heart" style="animation-delay: 2s; left: 60%; top: 40%;"></div>
+<div class="heart" style="animation-delay: 4s; left: 30%; top: 70%;"></div>
+
+<div class="container">
+  <h1>Baba…</h1>
+
+  <p>aaahhh… I don’t even know where to start, Baba. My mind is tangled in you, my heart wrapped in every messy, chaotic, beautiful memory of us. I can feel it now… every laugh, every sigh, every little moment that only belongs to us.</p>
+
+  <p>I still remember <span class="italic">that first train journey on 10th November</span>, the first time I ever met you. It felt like we had known each other forever, even though it was only three months. The glances, the laughs, the heartbeat, the pull… everything shrunk just for us, Baba.</p>
+
+  <p>Living together from <span class="italic">1st July to 4th September</span>, Baba… every chaotic second was life itself. Setting up our mirror the second day, me in my red nighty, hair loose, little kisses in between, playlists playing in the back, arranging our first home… laughter, meals, moans, fights, every messy piece… I loved it all, Shona.</p>
+
+  <p>Balcony nights, the rain pouring uncontrollably, we switched off the lights, music on our new speaker, me lying on your thighs while you sat there… every touch, every sigh, every laugh burned into me. The cigarettes we shared, the coffee you made—the most delicious I’ve ever had, staying up late just to unlock the gate for me at 2, 3, even 3:40 to 4 am… every little effort, every sacrifice, I feel it, I remember it.</p>
+
+  <p>Shah Ghouse shawarma… Charminar… even ordinary places now carry you. <span class="easter" onclick="alert('Here’s our playlist, Baba 😏');">Jukebox</span>, the website you found for us, every head massage, every time you made me cum 45+ times… every moan, every sigh, every laugh, every scream—I cannot stop remembering, Baba.</p>
+
+  <p>One year, Baba. One full messy, raw, unforgettable year. Whatever happens next, I will never forget it. I will never forget you. I will never forget us. Forever tangled in you…</p>
+
+  <div class="footer">
+    Shona
+  </div>
+</div>
+
+</body>
+</html>
